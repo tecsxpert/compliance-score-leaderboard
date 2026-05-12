@@ -17,3 +17,11 @@ CREATE TABLE IF NOT EXISTS compliance_record (
 );
 
 CREATE INDEX IF NOT EXISTS idx_compliance_status ON compliance_record (status);
+
+CREATE TABLE IF NOT EXISTS compliance_score (
+    id BIGSERIAL PRIMARY KEY,
+    employee_name VARCHAR(255) NOT NULL,
+    score INT NOT NULL CHECK (score >= 0 AND score <= 100),
+    department VARCHAR(255),
+    status VARCHAR(50)
+);

@@ -1,6 +1,7 @@
 # Tool-103 Compliance Score Leaderboard
 
 Backend work for Java Developer 1 responsibilities:
+
 - Spring Boot setup
 - Service layer
 - JWT auth and RBAC
@@ -11,7 +12,7 @@ Backend work for Java Developer 1 responsibilities:
 
 - `backend/` Spring Boot 3 + Java 17
 - `ai-service/` minimal Flask service placeholder
-- `frontend/` minimal frontend placeholder
+- `frontend/` Vite + React
 - `docker-compose.yml` full local stack
 
 ## Prerequisites
